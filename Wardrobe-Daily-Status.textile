@@ -1,0 +1,343 @@
+
+
+15 Nov
+1 hour 32 mins
+8:38	10:10
+Reviewed design changes in user closet
+Demetrio design changes in Items page
+Raised PR https://github.com/Wardrobetech/rails/pull/616
+
+14 Nov
+2 hour 08 mins
+11:14	13:22
+working on Demetrios sketches on user closet
+sketch -> html slim
+apply css
+added brand, item name and rental prize
+adding view in app link and instagram
+aligning instagram image is tricky
+
+
+13 Nov
+0 hour 30 mins
+10:04	10:34
+review 602, 603
+review 606, 607
+next: get app link missing in user items
+
+12 Nov
+2 hour 21 mins
+9:10	9:22
+9:34	10:00
+10:56	11:34
+11:50	12:55
+Emails on old templates New Chat Message, Invite User, Payout information change, 
+Email Changed notification, Return reminder to renter, Pickup reminder to renter
+review email triggers
+confirmation page after password reset
+moving pdf to static s3 bucket from repository
+unable to read s3 pdf file in rails server
+Next: https://github.com/Wardrobetech/rails/pull/601
+hubs -> items
+
+11 Nov
+3 hour 49 mins
+9:00	10:13
+10:26	10:40
+11:25	11:54
+12:07	2:00
+links in emails
+https://wearwardrobe.co/api/v1/redirect_to_url?url=wardrobetech://settings/notification
+https://wearwardrobe.co/api/v1/redirect_to_url?url=wardrobetech://bag
+
+old links are invalid, replace with new links
+wardrobetech://open-app/0/ -> open app
+wardrobetech://open-settings/#{@user.id}/ -> user settings in app
+wardrobetech://open-BAG/0/ -> user bag
+fix failing test cases on master-2
+cherry pick branch changes to master-2
+fixed authentication_spec
+fixed hub_spec
+Waiting for app deep links from Rahul
+
+10 Nov
+3 hour 44 mins
+9:18	10:20
+12:22	13:15
+2:55	3:18
+4:34	6:00
+testing high voltage gem
+need to have different layouts for some pages.. looks high voltage layouts cant be specific to action
+after discussion with stephan, dropped the idea of high-voltage as in some scenarios we still need to use old method of supporting static pages.
+reset password template
+reset password functionality is broken never resets the password, no failed error shown
+height_mm is mandatory now
+reset password working now
+
+9 Nov
+3 hour 47 mins
+8:52	10:10
+12:27	1:30
+2:56	3:30
+4:33	5:25
+look for best practices to manage large files without putting in repository
+discussion with stephan on handling pdf files and url redirect
+next: 
+	high voltage to staging
+	mailer
+		password reset template
+		links
+		new s3 bucket for images
+added s3 bucket for static images, uploaded images
+added new config variabled and replacing image path occurrences with new config
+testing on development environment
+images are slower to load from amazon s3
+handle item photos
+testing on staging environment
+compare image loading s3 vs cloudfront
+raised pr to merge in master-2
+
+8 Nov
+4 hour 17 mins
+8:45	9:50
+10:03	12:10
+9:30	10:00
+11:10	11:45
+generated favicon icons for android chrome devices.
+uploaded all the favicon icons (ms, apple, android) to the s3 bucket and tested it.
+fixed missing hero image from /lend page
+redirect links from email template
+working on moving mailer images to s3 bucket
+User.find(224).send(:send_welcome_message)
+implemented high voltage gem
+issue with pundit authorization, added high voltage as exception
+production fix: Item page, move warnings to product description
+
+7 Nov
+3 hour 49 mins
+9:19	11:30
+12:10	12:30
+2:47	3:30
+7:45	8:20
+review raised pr
+prioritizing items for today
+Changes by Adarsh
+	Google tracking code into our website: wearwardrobe.co
+	Also, pls change the favicon to our logo
+	https://michaelsoolee.com/google-analytics-rails-5/
+		don't expose tracking-id, use partial
+		can add to all layouts?
+new favicon
+thinking over solution to balance new items, seen and may like items in searches; ranking alogorithm?
+custom url to app notification settings
+metamagic title and description for each page?
+looked at issue of missing mid-hero image in production
+discussion with suraj on favicon image formats
+Next tomorrow: favicon, mid-hero image missing, notification redirect, metadata, item location admin screen,
+
+
+6 Nov
+7 hour 16 mins
+8:54	10:40
+1:44	2:30
+3:07	3:30
+4:51	5:50
+6:34	6:58
+7:33	8:19
+9:00	9:25
+10:08	11:55
+Recollecting what's remaining
+Pending:
+	Failing spec test cases
+	Spec test cases for new pages views
+	Spec test cases for email
+	hubs -> items controller
+	stephan review comments on staging pr
+discussion with stephan on next important things.
+fixed failig test cases in item controller
+fixed order model failing test cases
+Fix links in auto emails
+next: add tests for email templates
+	renter complete receipt
+		to email, from email, subject
+		item name
+		deliver or pickup
+		has footer: hello@wearwardrobe
+		has header: Thank you for renting with us!
+	completed_order_send_to_lender
+		to email, from email, subject
+		header: Rental Completed!
+		item name
+		footer
+	book_request_send_to_renter
+		to email, from email, subject
+		header: It’s booked!
+		delivery vs pickup
+		order id
+		item name
+	account_closed
+
+	password change
+
+	registration
+		to email, from email, subject
+		header, footer
+added test cases shared by stephan
+adding password changed & book receipt test cases
+associated objects are getting persisted in rspec
+order_mailer spec failing as order_item name is not displayed
+added rspec for all new order_mailer templates
+
+5 Nov
+8 hour 13 mins
+8:20	10:55
+11:15	12:15
+12:53	13:45
+2:55	3:10
+5:00	6:00
+6:20	7:00
+7:51	8:11
+9:14	10:29
+12:00	12:16
+account closed, different background color from other templates
+staging-development diff commit revert
+move items under user namespace
+passwored change request template
+next: 
+	staging development diff - done
+	items under user namespace
+	fix delivery vs pickup
+	fix links in emails and website
+	move dev emails to staging
+Next: display items belong to hub.. tricky part at the moment
+move hubs_map under hubs and hubs -> prospective_hub
+upgrading to latest ruby
+after upgraded ruby still pointing to old version, working on fix.
+seems install ruby-railties as root user messed it up, fixed now.
+moving hubs related pages under hub controller
+fixing links in website
+handle pickup vs delivery email template
+cherry pick commits to staging
+
+
+
+4 Nov
+10 hour 34 mins
+8:50	10:40
+11:10	12:40
+1:24	1:55
+3:01	3:25
+4:31	7:00
+7:16	8:20
+8:37	9:05
+9:43	11:05
+11:34	12:30
+review pr 544 545
+working on register email template
+name conflict, not picking default layout
+footer layout
+working on renter receipt
+creating partial layouts
+pull values from db
+items partial layout
+photos partial layout
+make footer style configurable
+Next: lender template
+lender template is very tricky, needs emails for each item owner
+book request confirmation template
+account related email template
+pushing missing commits from development to staging
+reviewing code changes
+Pending:
+	account templates
+	fix hub delivery vs pickup
+putting styles at one place
+next: fix background color of account_closed table
+
+
+3 Nov
+7 hour 40 mins
+9:18	10:30
+10:55	11:40
+12:25	13:15
+4:30	5:00
+5:05	6:00
+6:37	7:00
+7:17	8:15
+8:25	8:40
+9:28	10:20
+11:13	11:52
+12:17	12:38
+cross-origin issue
+working on amazon s3 bucket settings to enable request header forward
+change image url to rails image tag
+updated cors configuration in aws settings:
+This has been fixed now, I had to change the 'Behavior settings' in CloudFront console (https://aws.amazon.com/premiumsupport/knowledge-center/no-access-control-allow-origin-error/).
+Actually, cloudfront was not passing the origin request headers to the asset headers (css file). I made these changes & we will need to do the same on staging and production as well.
+Getting started on email templates
+Steps:
+	break template into components
+	convert to slim
+	integrate db values
+	test
+going through exising code related to emails
+getting all pieces together.. state trigger, email template, how to test
+working on welcome email, getting issue with encoding
+playing with hub_spec
+html to slim, separate place for email images
+discussion with stephan for things to watch out for
+preview emails: checking rails:mailerController:preview
+registration preview
+slim appending | vertial separator after every new line
+understading layouts, so common pieces could be used
+
+2 Nov
+2 hour 47 mins
+8:52	10:00
+1:24	2:05
+11:12	12:10
+Pending: 
+	default avatar
+	wardrobe logo should take to hope page
+	hub page background white, spacing in items
+	fomo
+	map of hubs, 
+	cerapro font
+	push to staging as well
+	rent-> find your hub -> map of hubs
+	hubs-> signup -> singup section
+	test cases
+reviewing implementation till now
+replace default avatar, hub background color, items spacing
+adding fomo page
+adding page 'map of hubs'
+Pending:
+	cerapro font
+	push to staging
+cherry pick commit to staging branch
+merged to staging and raised pr request
+reproducing cross-origin devserver error on local server.
+testing by setting meta tag
+
+1 Nov
+4 hour 09 mins
+9:56	10:10
+10:17	10:39
+10:55	12:56
+8:50	9:20
+11:00	12:02
+hubs page
+fixing images and spaces
+looks alike to template now, next work on signup
+working on signup page
+replaced html form with rails util form_for
+adding field validation for prospective_hub
+verified prospective hub is getting saved and emails is triggered
+Next: commit early to push on staging, Demetrios feedback, allow cross origin
+review code changes
+merge development branch and push for PR request
+circleci build failing
+working on cross-origin issue
+Access to font at 'https://d3myy1jafiv6kf.cloudfront.net/assets/items/CeraPRO-Regular.ttf' from origin 'http://35.173.229.207' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+
