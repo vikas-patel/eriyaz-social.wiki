@@ -1,4 +1,152 @@
+January Hours: 27.1
 
+***
+7 Jan
+1 hour 10 mins
+12:10	1:20
+going through the new website desing
+technical discussionw with stephan
+readinig draper library
+handle dynamic content in home page
+looking at search page template
+
+10 Jan
+1 hour 30 mins
+6:40	7:20
+8:10	9:00
+resetting the master repository
+quick glance to recent development
+fixing ruby version mismatch
+db missing role, db migration
+environment ready
+error with pricing model
+problem in merging new css changes with old css.. user and item pages can break.
+discussing with Suraj for possible solutions
+
+11 Jan
+2 hour 19 mins
+6:00	7:05
+9:53	10:45
+11:03	11:25
+going through the new home layout and css changes
+thinking over and listing down the possible changes
+Broken:
+	Get the app background
+	hubs top extra space
+	items page has same color footer as body
+	Browse link, Partners link ?
+page-controller
+	replace footer and css: make sure other pages are working fine
+	replace header of home page
+	replace body
+	replace partials
+		load top items and top users, add caching
+	move js to separate files
+	add index on followers_count
+	helper method (user avatar) with prensentation ruby gem
+
+12 Jan
+6 hour 14 mins
+9:51	11:30
+11:54	12:30
+2:50	3:20
+4:36	4:50
+5:01	5:35
+5:50	7:20
+10:01	10:33
+10:44	11:23
+html to slim
+added header and sections
+issue with owl-carousel items, seems js functions are not executing
+js to coffee script
+partial template for top users
+partial template for top items
+Todo:
+	make sure images are loaded
+	fonts working fine
+	stiky header broken in home, css class -> header2
+	top user, alternate item image
+	make sure all links are working
+	SEO h1/h2
+managing images
+fixing error in css image paths
+
+13 Jan
+5 hour 09 mins
+8:32	11:40
+12:02	12:35
+3:07	3:27
+11:03	11:12
+11:21	12:20
+fixing minor bugs, links, old design pages e.g. item, user, lend
+segregating js functions specific to pages
+alter curated-item image
+bug: top nav on scroll bg-color
+fixing header is not fixed when scrolling down
+move items/pages/users different js files
+working on search results
+looking at ruby gems library kaminari that supports pagination
+looking at library options to customize the views
+
+14 Jan
+2 hour 55 mins
+8:18	10:10
+10:30	11:33
+replacing pagination styles
+merging remote changes and routine stuff: db migration, resolve conflict
+next tickets on Monday
+home page title
+links to brands and category pages
+next: product page h1, h2
+
+15 Jan
+3 hour 37 mins
+8:24	9:16
+9:35	10:36
+11:26	12:30
+12:45	13:25
+Working on Demetrios review changes
+	The arrow that populates when Catalogue is expanded/hovered over comes up above the word
+	General item display issues; Already discussed 
+	Usernames in “Curated by […]” section should remain #283234
+	>Add some padding between the users profile picture, username, and followers 
+	Remove “Rent” from the navigation in the Lend page
+	Add new footer to the Lend page
+	“Click Here” in Wardrobe Guarantee section will take the user to FAQ
+	Website (Mobile):
+	Sticky nav’s height is too thick 
+	Wardrobe logo in the nav is not centered with the Menu icon and CTA
+	Can’t close out of Menu after it’s opened
+	Can’t scroll to browse more categories when Menu is expanded 
+	Wardrobe Guarantee icon is distorted
+
+16 Jan
+1 hour 38 mins
+12:30	12:58
+4:00	4:40
+4:50	5:20
+working on product pages h1,h2,h3 (seo friendly)
+replacing image alt attribute with item names
+same for user closet images
+fixing failed test cases
+https://github.com/Wardrobetech/rails/pull/800
+
+28 Jan
+2 hour 34 mins
+9:36	11:45
+12:25	12:50
+syncinig up the repository, running migration
+db mirgration failing with error:
+	Caused by: LocalJumpError: no block given (yield)
+going through all the required changes
+tried the css changes on browser developer tool
+integrating the css with code repository
+retesting the changes
+raised the PR
+
+December Hours: 0.0
+
+***
 November Hours: 66.6
 
 ***
