@@ -1,3 +1,65 @@
+February Hours: 
+
+
+***
+
+5 Feb:
+3 hour 04 mins
+8:00	8:25
+9:57	10:29
+11:28	13:35
+going through the new design changes
+discussing design changes and required details with team
+sync code base, db migration
+breaking html page into smaller components
+html to slim
+integrating css
+fixing image paths
+
+6 Feb
+0 hour 34 mins
+9:41	10:15
+going through stephan changes
+faq page
+doubts in top designer page
+
+7 Feb
+7 hour 26 mins
+8:42	11:40
+12:07	13:30
+4:12	5:15
+5:56	7:06
+8:10	9:02
+faq has different header
+faq page is done
+segraged whole css to specific pages
+media css are overridden
+top designer page
+html to slim
+integrating css
+catalogue arrow broken
+refactor js files.. segregated common js files and page specific js file
+designers in alphabatical row
+checking finer details
+some font-size are different, replaced hardcoded urls with path
+make carousel scroller circular
+anchor click should position alphabet row just below sticky header
+review and commit
+
+8 Feb
+2 hour 06 mins
+9:38	11:05
+12:01	12:40
+slim docs to indent leading spaces
+stephan review suggestions
+pluck name, slug from brand object
+
+9 Feb
+9:58	10:30
+rails asset pipeline
+
+***
+
 January Hours: 27.1
 
 ***
