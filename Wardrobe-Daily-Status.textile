@@ -1,5 +1,6 @@
-February Hours: 
 
+
+Feb Hours:
 
 ***
 
@@ -57,6 +58,185 @@ pluck name, slug from brand object
 9 Feb
 9:58	10:30
 rails asset pipeline
+commit and merge
+--------------------
+
+10 Feb
+4:07	4:42
+4:45	5:18
+5:29	5:38
+6:20	7:15
+admin tool for saved searches
+existing active admin pages
+memeber action, policies
+todo:
+	dispay a 'unown' button for 'own' saved searches
+	click action to remove user_id
+	policy permission
+
+11 Feb
+8:43	9:16
+9:24	10:25
+10:58	11:50
+member action to remove user_id
+policy to restric action to super_user only
+show button in show and index
+merge and commit
+
+12 Feb
+2:17	2:27
+4:24	4:51
+4:55	5:25
+6:31	7:01
+7:52	8:21
+11:20	12:05
+going through admin tasks
+going through the new backup tasks assigned by stephan
+new discount design template
+figlet font
+going through wishlist worker
+email template for wishlist discount
+
+13 Feb
+8:49	9:35
+9:43	10:16
+10:39	11:42
+12:33	1:50
+4:45	5:11
+8:01	9:20
+9:30	10:55
+copying new logo2x to aws static bucket
+new discount template
+	html to slim
+UserDiscountMailer
+showing items list
+added active admin page for user discount
+trouble in saving item_ids for discount: fixed now
+stuck with order_item not displayed in user discount associations
+seem I mixed up items with order_items :(
+fixed order_items
+show items in a groupd of 3
+pending:
+	CTA button style broken
+	create text template
+
+14 Feb
+8:38	11:00
+11:35	1:00
+1:11	2:05
+9:41	10:45
+Stephan commits
+Discussion with stephan on the next tasks
+next ticket: don't mark soiled for some categories e.g. hat, bag
+add an exception, barcode not must for some categories.
+needs barcode 
+rails migration script
+test cases
+stuck with test cases: associated objects (category) of item is not updating.
+finally issue is resolved.
+
+15 Feb
+9:35	11:01
+12:30	1:10
+going through next tickets
+analytics on user funnel
+going through articles and tools on analytics
+
+16 Feb
+8:35	9:50
+discussion on possible ways to track user events
+firebase vs facebook analytics vs ahoy
+limitation with ahoy.. bloating existing database
+
+17 Feb
+8:28	10:05
+10:30	11:12
+Next: copy address to order before delivery_pickup
+looked the code and possible changes
+discussion with stephan on required changes where order address is used
+docs on split order states (logical and movement)
+review: item split state
+
+18 Feb
+9:30	10:25
+10:45	11:01
+11:22	11:52
+11:59	12:20
+12:31	1:34
+show "receipt" on orders the way users would see it
+attempted to install wardrobe app: got hold of ipad-mini but it can't be upgraded to ios 10v
+rails-side cloudinary
+cloudinary to auto upload the modified images
+how assests are synced in cloudfront
+move from cloudfront -> Cloudinary
+cloudinary: responsive images
+next:
+	syncup public assets with cloudinary
+	test responsive page?
+	mark enhanced_image_tag true
+
+19 Feb:
+8:50	9:30
+discussion with stephan on broken tr>tr html tags
+book-email to renter is breaking for rounded corner
+
+20 Feb:
+8:32	10:30
+11:13	11:56
+12:05	12:29
+12:44	13:45
+new website design
+listed down the changes made to the designs
+working on new hub page
+html -> slim
+integrating sections one by one
+correcting image paths
+locating new hub css changes
+moving hub related css to separate file
+hub page looks good now.
+Next: footer page
+replace hardcoded urls with url paths
+footer page looks good now
+Next: home page changes
+home pages: replace icons
+lend page: modify 'how it works'
+review changes
+Next: add rspec tests
+
+26 Feb
+8:38	9:37
+11:05	11:25
+11:34	12:28
+12:31	1:20
+3:00	3:25
+html syntactical errors
+html validation gems
+compare different available gems
+playing with gem 'headhunter'
+this gem is not active now: https://github.com/jmuheim/headhunter/issues/16
+issue: html_validation, giving error file not found.
+installed the html tidy -> gives too many warnings and errors
+latest version of tidy -> looks good now, few warnings
+
+27 Feb
+10:01	10:18
+11:43	12:30
+1:42	2:00
+2:16	3:18
+7:01	7:50
+9:14	10:20
+next:
+	report all errors in web pages
+	identify easy ones to fix first
+	if something complex, comment it for later
+	don't minify the html in test run
+Slim::Engine.set_default_options pretty: true
+html_validation expects to work from feature spec only
+evaluting gem 'be_valid_asset' works from action_controller as well.
+Item show page: most of test case failed because item object in test suite has incomplete details
+can't use 'be_valid_asset' as it makes external http call to validate the file.
+html_validation gem has a bug, raised here: https://github.com/ericbeland/html_validation/issues/16
+Stephan, I also evaluated gem 'be_valid_asset' but it makes external http call to validate the file, so excluded it.
 
 ***
 
