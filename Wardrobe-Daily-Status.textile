@@ -57,11 +57,13 @@ pluck name, slug from brand object
 
 9 Feb
 9:58	10:30
+0 hour 32 mins
 rails asset pipeline
 commit and merge
 --------------------
 
 10 Feb
+2 hour 12 mins
 4:07	4:42
 4:45	5:18
 5:29	5:38
@@ -75,6 +77,7 @@ todo:
 	policy permission
 
 11 Feb
+2 hour 26 mins
 8:43	9:16
 9:24	10:25
 10:58	11:50
@@ -84,6 +87,7 @@ show button in show and index
 merge and commit
 
 12 Feb
+2 hour 51 mins
 2:17	2:27
 4:24	4:51
 4:55	5:25
@@ -98,6 +102,7 @@ going through wishlist worker
 email template for wishlist discount
 
 13 Feb
+6 hour 49 mins
 8:49	9:35
 9:43	10:16
 10:39	11:42
@@ -121,6 +126,7 @@ pending:
 	create text template
 
 14 Feb
+5 hour 45 mins
 8:38	11:00
 11:35	1:00
 1:11	2:05
@@ -136,6 +142,7 @@ stuck with test cases: associated objects (category) of item is not updating.
 finally issue is resolved.
 
 15 Feb
+2 hour 06 mins
 9:35	11:01
 12:30	1:10
 going through next tickets
@@ -143,12 +150,14 @@ analytics on user funnel
 going through articles and tools on analytics
 
 16 Feb
+1 hour 15 mins
 8:35	9:50
 discussion on possible ways to track user events
 firebase vs facebook analytics vs ahoy
 limitation with ahoy.. bloating existing database
 
 17 Feb
+2 hour 19 mins
 8:28	10:05
 10:30	11:12
 Next: copy address to order before delivery_pickup
@@ -158,6 +167,7 @@ docs on split order states (logical and movement)
 review: item split state
 
 18 Feb
+3 hour 05 mins
 9:30	10:25
 10:45	11:01
 11:22	11:52
@@ -176,11 +186,13 @@ next:
 	mark enhanced_image_tag true
 
 19 Feb:
+0 hour 40 mins
 8:50	9:30
 discussion with stephan on broken tr>tr html tags
 book-email to renter is breaking for rounded corner
 
 20 Feb:
+4 hour 06 mins
 8:32	10:30
 11:13	11:56
 12:05	12:29
@@ -204,6 +216,7 @@ review changes
 Next: add rspec tests
 
 26 Feb
+3 hour 27 mins
 8:38	9:37
 11:05	11:25
 11:34	12:28
@@ -219,6 +232,7 @@ installed the html tidy -> gives too many warnings and errors
 latest version of tidy -> looks good now, few warnings
 
 27 Feb
+4 hour 19 mins
 10:01	10:18
 11:43	12:30
 1:42	2:00
